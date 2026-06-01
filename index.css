@@ -1,0 +1,15 @@
+.movie-item {
+    margin-bottom: 10px;
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 4px;
+    background-color: #acd2ec;
+    color: #000;
+    cursor: pointer;
+    list-style: none;
+    width: fit-content;
+}
+
+.movie-item:hover {
+    background-color: #eee;
+}
